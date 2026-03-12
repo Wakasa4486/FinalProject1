@@ -1,0 +1,99 @@
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    
+}
+
+h3{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 28px;
+}
+
+header{
+    background-color: gray;
+}
+
+ul {
+    display: flex;
+    gap: 550px;
+    height: 150px;
+}
+
+li {
+    align-content: center;
+}
+
+.list a {
+    display: block;
+    line-height: 55px;
+    color: greenyellow;
+    background-color: rgb(234, 210, 0);
+    transition: border-radius 0.5s linear, color 0.5s linear, transform 0.5s linear;
+}
+
+.list a:hover{
+    border-radius: 15px;
+    color: rgb(51, 0, 255);
+    transform: scale(1.15);
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 150px;
+}
+
+img{
+    width: 250px;
+    gap: 50px;
+    transition: all 0.5s ease;
+}
+
+img:hover{
+    transform: rotate(15deg) scale(1.15);
+}
+
+.hlv{
+    display: flex;
+}
+
+.hlv img{
+    display: block;
+    text-align: right;
+    margin-left: auto;
+    width: 350px;
+}
+
+.hlv p{
+    text-align: left;
+    width: 555px;
+}
+
+.box{
+    display: flex;
+    margin: auto;
+    gap: 15px;
+    width: fit-content;
+}
+
+.box h2 {
+    color: blue;
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-size: 2em;
+    transition: all 0.5s ease;
+}
+
+.box h2:hover {
+    transform: scale(1.15);
+}
+
+.box img {
+    width: 80px;
+}
+
+
+
+
